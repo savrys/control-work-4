@@ -9,7 +9,3 @@ uvicorn app.main:app --reload
 
 ## Тесты
 pytest -v
-
-## Миграции
-alembic revision --autogenerate -m "message"
-alembic upgrade head
